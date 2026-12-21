@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: restart-test
+
+spec:
+  restartPolicy: Always
+
+  containers:
+    - name: crash-container
+      image: busybox:1.36
+      command: ["sh", "-c", "echo Hello; exit 1"]
