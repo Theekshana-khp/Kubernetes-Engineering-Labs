@@ -7,7 +7,7 @@ spec:
   replicas: 2
   selector:
     matchLabels:
-      app:  nginx-stateful
+      app: nginx-stateful
   template:
     metadata:
       labels:
