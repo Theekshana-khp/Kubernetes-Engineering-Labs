@@ -11,7 +11,7 @@ spec:
   template:
     metadata:
       labels:
-        app:  ninx-stateful
+        app:  nginx-stateful
 
     spec:
       containers:
